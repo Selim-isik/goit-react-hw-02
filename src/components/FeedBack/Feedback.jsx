@@ -1,4 +1,4 @@
-function Feedback({ feedback, positivefeedback }) {
+function Feedback({ feedback, positiveFeedback }) {
   const totalFeedback = feedback.good + feedback.neutral + feedback.bad;
   if (totalFeedback === 0) {
     return (
@@ -14,7 +14,7 @@ function Feedback({ feedback, positivefeedback }) {
       <p>Neutral: {feedback.neutral}</p>
       <p>Bad: {feedback.bad}</p>
       <p>Total: {feedback.totalFeedback}</p>
-      <p>Positive : % {positivefeedback}</p>
+      <p>Positive : % {positiveFeedback}</p>
     </>
   );
 }
